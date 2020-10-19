@@ -32,7 +32,7 @@ Buscamos un **Software Engineer** con talento para incorporarse a un equipo de d
 * Horario flexible
 * Full remote
 * Clases de inglés en horario laboral
-* Formación continua, asistencia a cursos y conferencias con presupuesto anual
+* Formación continua, asistencia a cursos y conferencias
 * Acceso Club PSA: ventajas y descuentos exclusivos de las marcas Peugeot, Citröen y DS
 * Acceso a la plataforma Gympass
 * Retribución flexible: tickets restaurante, guardería, abono transporte, seguro médico privado

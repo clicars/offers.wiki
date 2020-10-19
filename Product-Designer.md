@@ -39,9 +39,14 @@ Buscamos incorporar a nuestro equipo un **Product Designer** que tendrá un pape
 * Nivel de inglés
 
 ### Se ofrece:
-* Retribución flexible y beneficios sociales: Tickets comida, abono transporte, guardería, seguro médico privado
+* Salario competitivo y beneficios sociales
+* Horario flexible
 * Teletrabajo principalmente, pero es importante ver y entender los flujos de trabajo físico en nuestro centro de venta/reacondicionamiento periódicamente
-* Clases de inglés en la oficina
+* Clases de inglés en horario laboral
+* Formación continua, asistencia a cursos y conferencias
+* Acceso Club PSA: ventajas y descuentos exclusivos de las marcas Peugeot, Citröen y DS
+* Acceso a la plataforma Gympass
+* Retribución flexible: tickets restaurante, guardería, abono transporte, seguro médico privado
 * Formar parte de un equipo motivado y con mucho talento
 
 Si eres una persona sin miedo a enfrentarte a nuevos retos, con ganas de aprender continuamente y formar parte de un proyecto que está revolucionando tecnológicamente un sector que llevaba mucho tiempo necesitándolo... ¡te estamos esperando!
