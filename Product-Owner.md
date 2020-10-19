@@ -52,3 +52,5 @@ Buscamos incorporar a nuestro equipo un **Product Owner** que tendrá un papel c
 Si eres una persona sin miedo a enfrentarte a nuevos retos, con ganas de aprender continuamente y formar parte de un proyecto que está revolucionando tecnológicamente un sector que llevaba mucho tiempo necesitándolo... ¡te estamos esperando!
 
 Puedes aplicar escribiendo un email a [seleccion@clicars.com](mailto:seleccion@clicars.com) especificando en el asunto *Oferta Product Owner*
+
+![Clicars](https://github.com/clicars/offers/blob/master/clicars.jpg)
