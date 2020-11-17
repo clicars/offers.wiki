@@ -38,7 +38,6 @@ Buscamos un **DevOps** para incorporarse a un equipo de desarrollo con mucho tal
 * Clases de inglés en horario laboral
 * Formación continua, asistencia a cursos y conferencias
 * Acceso Club PSA: ventajas y descuentos exclusivos de las marcas Peugeot, Citröen y DS
-* Acceso a la plataforma Gympass
 * Retribución flexible: tickets restaurante, guardería, abono transporte, seguro médico privado
 * Formar parte de un equipo motivado y con mucho talento
 
