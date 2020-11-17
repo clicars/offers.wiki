@@ -2,7 +2,7 @@
 
 Desde el principio hemos concebido Clicars como una empresa tecnológica que compra y vende coches. Nos encargamos de comprar, transportar, peritar, reacondicionar, vender, enviar y la post-venta de todos nuestros coches. Y la única forma de hacer esto de forma escalable era basar todos nuestros procesos en la tecnología. Para ello hemos creado un ecosistema de servicios internos basados en una arquitectura hexagonal donde todos y cada uno de los empleados trabajan con un mismo front común, controlando todos los flujos de trabajo. Además este software está basado en la filosofía de que el trabajo venga a la gente, y no que la gente tenga que buscar el trabajo; generando cada área al resolver sus tareas, nuevo trabajo y tareas para la siguiente área en el flujo. Todos los empleados, desde compras hasta el equipo de entregas, pasando por los mecánicos, trabajan con nuestros servicios. Ponemos el foco en la automatización del trabajo y en tener la empresa bajo el control de la tecnología, optimizando todos y cada uno de los flujos de trabajo. Ser una empresa data-driven es una de las claves de nuestro éxito.
 
-Buscamos incorporar a nuestro equipo un **Product Owner** que tendrá un papel crítico liderando la visión, gestión e iteración del producto tecnológico de Clicars y sus aplicaciones.
+Buscamos incorporar a nuestro equipo un **Product Manager** que tendrá un papel crítico liderando la visión, gestión e iteración del producto tecnológico de Clicars y sus aplicaciones.
 
 **Liderarás una squad de desarrollo** especializada en una parte concreta del flujo de negocio de la compañía y **tus funciones en el día a día serán**:
 
@@ -56,6 +56,6 @@ Buscamos incorporar a nuestro equipo un **Product Owner** que tendrá un papel c
 
 Si eres una persona sin miedo a enfrentarte a nuevos retos, con ganas de aprender continuamente y formar parte de un proyecto que está revolucionando tecnológicamente un sector que llevaba mucho tiempo necesitándolo... ¡te estamos esperando!
 
-Puedes aplicar escribiendo un email a [seleccion@clicars.com](mailto:seleccion@clicars.com) especificando en el asunto *Oferta Product Owner*
+Puedes aplicar escribiendo un email a [seleccion@clicars.com](mailto:seleccion@clicars.com) especificando en el asunto *Oferta Product Manager*
 
 ![Clicars](https://github.com/clicars/offers/blob/master/clicars.jpg)
