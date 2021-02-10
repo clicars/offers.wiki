@@ -12,7 +12,7 @@ Buscamos un **Software Engineer** con talento para incorporarse a un equipo de d
 * Dominio de Javascript (mínimo JQuery, idealmente haber trabajado con Angular o VueJS)
 
 ### Valorable:
-* PHP 100% tipado, usamos PHP 7.4
+* PHP 100% tipado, usamos PHP 8
 * Angular
 * VueJS
 * Python
