@@ -15,7 +15,7 @@ Buscamos un **DevOps** para incorporarse a un equipo de desarrollo con mucho tal
 * Herramientas de Integración continua (Jenkins)
 
 ### Valorable:
-* PHP 100% tipado, usamos PHP 7.4
+* PHP 100% tipado, usamos PHP 8
 * TDD e Integración Continua
 * MySQL
 * Python
