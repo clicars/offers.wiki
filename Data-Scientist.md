@@ -16,6 +16,7 @@ Buscamos un **Data Scientist** para formar parte de una squad de datos en creaci
 * SQL
 * Python
 * Dominar uno o más frameworks de Data Science: Tensorflow, XGBoost, Pytorch, etc
+* Dominar técnicas de Data Mining y Análisis Predictivo
 
 ### Se ofrece:
 * Salario competitivo y beneficios sociales
