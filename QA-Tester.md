@@ -11,7 +11,7 @@ Buscamos un **QA Tester** con mucho talento para incorporarse a una de nuestras 
 * Trabajar codo con codo con los desarrolladores de tu squad para hacer bug hunting y mejorar la calidad de los desarrollos
 * Liderar la automatización de tests de integración y escenarios de prueba
 * Ejecución de tests exploratorios
-  * Apoyar al equipo de desarrollo identificando y comunicando los errores encontrados y las casuísticas que llevan a ellos
+* Apoyar al equipo de desarrollo identificando y comunicando los errores encontrados y las casuísticas que llevan a ellos
 * Ayudar a extender mentalidad de tests-first en los equipos
 
 ### Encajas a la perfección si tienes:
