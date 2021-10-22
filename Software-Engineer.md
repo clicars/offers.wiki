@@ -4,7 +4,7 @@ Desde el principio hemos concebido Clicars como una empresa tecnológica que com
 
 Aunque las tecnologías más utilizadas son PHP y Angular, también utilizamos otras como Python, VueJS, Node y hasta Ruby. Usamos tanto bases de datos relacionales como no-sql, capas de caché, colas, websockets... Tenemos múltiples proyectos y siempre elegimos la tecnología más indicada para cada necesidad. Usamos contenedores docker y la arquitectura orquestada con kubernetes. Además hacemos mucho hincapié en buenas prácticas y el uso adecuado de patrones de diseño y principios de ingeniería del software.
 
-Buscamos un **Software Engineer** con talento para incorporarse a un equipo de desarrollo con mucho talento y participar activamente en la evolución de nuestros proyectos y arquitectura tecnológica.
+Buscamos un **Software Engineer** con mucho talento para incorporarse a una de nuestras squads de desarrollo y participar activamente en la evolución de nuestros proyectos y arquitectura tecnológica.
 
 ### Se requiere:
 * Dominio de PHP habiendo trabajado con frameworks previamente (Slim, Symfony...)
@@ -31,13 +31,12 @@ Buscamos un **Software Engineer** con talento para incorporarse a un equipo de d
 * Salario competitivo y beneficios sociales
 * Horario flexible
 * Full remote
-* Clases de inglés en horario laboral
 * Formación continua, asistencia a cursos y conferencias
 * Acceso Club PSA: ventajas y descuentos exclusivos de las marcas Peugeot, Citröen y DS
-* Retribución flexible: tickets restaurante, guardería, abono transporte, seguro médico privado
+* Retribución flexible: clases de inglés, tickets restaurante, guardería, abono transporte, seguro médico privado, Gympass y muchas más opciones
 * Formar parte de un equipo motivado y con mucho talento
 
-Si eres una persona sin miedo a enfrentarte a nuevos retos, con ganas de aprender continuamente y formar parte de un proyecto que va a revolucionar tecnológicamente un sector que llevaba mucho tiempo necesitándolo... te estamos esperando!
+Si eres una persona sin miedo a enfrentarte a nuevos retos, con ganas de aprender continuamente y formar parte de un proyecto que está revolucionando tecnológicamente un sector que llevaba mucho tiempo necesitándolo... te estamos esperando!
 
 Puedes aplicar escribiendo un email a [seleccion@clicars.com](mailto:seleccion@clicars.com) especificando en el asunto *Oferta Software Engineer*
 
