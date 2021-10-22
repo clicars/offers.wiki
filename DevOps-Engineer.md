@@ -41,7 +41,7 @@ Buscamos un **DevOps** para incorporarse a un equipo de desarrollo con mucho tal
 * Retribución flexible: tickets restaurante, guardería, abono transporte, seguro médico privado
 * Formar parte de un equipo motivado y con mucho talento
 
-Si eres una persona sin miedo a enfrentarte a nuevos retos, con ganas de aprender continuamente y formar parte de un proyecto que va a revolucionar tecnológicamente un sector que llevaba mucho tiempo necesitándolo... te estamos esperando!
+Si eres una persona sin miedo a enfrentarte a nuevos retos, con ganas de aprender continuamente y formar parte de un proyecto que está revolucionando tecnológicamente un sector que llevaba mucho tiempo necesitándolo... ¡te estamos esperando!
 
 Puedes aplicar escribiendo un email a [seleccion@clicars.com](mailto:seleccion@clicars.com) especificando en el asunto *Oferta DevOps Engineer*
 
