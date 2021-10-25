@@ -9,7 +9,7 @@ Buscamos un **QA Tester** con mucho talento para incorporarse a una de nuestras 
 ### ¿Qué harás?:
 * Definir tests de aceptación para las historias de usuario de tu squad de la mano del Product Manager
 * Trabajar codo con codo con los desarrolladores de tu squad para hacer bug hunting y mejorar la calidad de los desarrollos
-* Liderar la automatización de tests de integración y escenarios de prueba
+* Liderar la automatización de tests de integración, escenarios de prueba y tests de APIs
 * Ejecución de tests exploratorios
 * Apoyar al equipo de desarrollo identificando y comunicando los errores encontrados y las casuísticas que llevan a ellos
 * Ayudar a extender mentalidad de tests-first en los equipos
