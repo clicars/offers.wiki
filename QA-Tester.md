@@ -15,7 +15,7 @@ Buscamos un **QA Tester** con mucho talento para incorporarse a una de nuestras 
 * Ayudar a extender mentalidad de tests-first en los equipos
 
 ### Encajas a la perfección si tienes:
-* Amplia experiencia automatizando con Selenium, Puppeteer o similares
+* Amplia experiencia automatizando con Selenium, Puppeteer o similares usando Python o Javascript
 * Experiencia definiendo y documentando tests de aceptación y escenarios de tests con un product manager
 * Pasión por la calidad del software y la caza de bugs
 * Capacidad de trabajo en equipo
