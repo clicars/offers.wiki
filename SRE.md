@@ -4,7 +4,7 @@ Desde el principio hemos concebido Clicars como una empresa tecnológica que com
 
 Aunque las tecnologías más utilizadas son PHP y Angular, también utilizamos otras como Python, VueJS o Node. Usamos tanto bases de datos relacionales como no-sql, capas de caché, colas, websockets... Tenemos múltiples proyectos y siempre elegimos la tecnología más indicada para cada necesidad. Usamos contenedores docker y la arquitectura orquestada con kubernetes. Además hacemos mucho hincapié en buenas prácticas y el uso adecuado de patrones de diseño y principios de ingeniería del software.
 
-Buscamos un **SRE** para incorporarse a un equipo de desarrollo con mucho talento y participar activamente en la evolución de nuestros proyectos y arquitectura tecnológica. Nuestras tareas tienen tres capas: frontend, backend e infraestructura. El DevOps que buscamos deberá participar en los flujos de desarrollo y ser capaz de tomar el liderazgo absoluto de la capa de infraestructura y participar también en la de backend.
+Buscamos un **SRE** para incorporarse a un equipo de desarrollo con mucho talento y participar activamente en la evolución de nuestros proyectos y arquitectura tecnológica. Nuestras tareas tienen tres capas: frontend, backend e infraestructura. El SRE que buscamos deberá participar en los flujos de desarrollo aplicando la metodología DevOps, ser capaz de tomar el liderazgo absoluto de la capa de infraestructura y participar también en la de backend.
 
 ### Se requiere:
 * Dominio de Linux
