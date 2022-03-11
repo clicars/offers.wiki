@@ -16,13 +16,6 @@ Buscamos incorporar a nuestro equipo un **Product Manager** que tendrá un papel
   * Mantener el Product backlog priorizado y el Product Roadmap definido en colaboración con el equipo técnico y stakeholders 
   * Participar de forma activa en las reuniones ágiles del equipo (planificación de sprint, daily meetings y retrospectivas)
 
-* User/Customer Research
-  * Entrevistas/Focus groups
-  * Sesiones de Design Thinking
-  * Sesiones de co-creación con usuarios
-  * Encuestas
-  * Test con usuarios
-
 * Test pre-release & QA
   * Test de todas las features pre y post-release, trabajando codo con codo con los developers de tu squad y el product designer, siendo no solo quien define el producto, sino quien valida la calidad del resultado de tu squad
 
